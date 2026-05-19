@@ -1,0 +1,15 @@
+{
+  "id": "uliviaembun/galaxy-morphology-fast-cnn",
+  "title": "Galaxy Morphology Fast CNN",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ijlalahmed10/galaxy10-decals"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

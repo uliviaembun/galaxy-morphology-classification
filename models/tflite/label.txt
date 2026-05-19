@@ -1,0 +1,4 @@
+Smooth_Elliptical
+Spiral
+Edge_on
+Interacting_Merger

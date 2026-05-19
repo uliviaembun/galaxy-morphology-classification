@@ -1,0 +1,35 @@
+# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and temporary outputs
+data/
+raw_data/
+dataset/
+outputs/
+submission/
+*.zip
+
+# Large model/checkpoint files
+*.h5
+*.keras
+*.ckpt
+checkpoint/
+
+# TensorFlow SavedModel
+saved_model/
+models/saved_model/
+
+# Kaggle local credentials
+kaggle.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
