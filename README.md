@@ -185,24 +185,23 @@ The inference output includes:
 ## Project Structure
 
 ```text
-morph_galaxy_classification/
-├── notebook.ipynb
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── LICENSE
+galaxy-morphology-classification/
 ├── assets/
 │   ├── accuracy_loss.png
 │   ├── confusion_matrix.png
 │   └── inference_result.png
 ├── models/
 │   ├── tflite/
-│   │   ├── model.tflite
-│   │   └── label.txt
+│   │   ├── label.txt
+│   │   └── model.tflite
 │   └── tfjs_model/
-│       ├── model.json
-│       └── group1-shard1of1.bin
-└── src/
+│       ├── group1-shard1of1.bin
+│       └── model.json
+├── .gitignore
+├── README.md
+├── kernel-metadata.json
+├── notebook.ipynb
+└── requirements.txt
 ```
 
 ---
