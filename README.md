@@ -137,35 +137,22 @@ The training history was visualized using accuracy and loss plots.
 
 ## Model Export
 
-The trained model was exported into three formats:
+The trained model was exported into three formats during the project:
 
-### TensorFlow SavedModel
+1. TensorFlow SavedModel
+2. TensorFlow Lite
+3. TensorFlow.js
 
-SavedModel is the standard TensorFlow format for model serving and deployment.
-
-### TensorFlow Lite
-
-TensorFlow Lite is used for mobile and embedded deployment.
-
-The exported TensorFlow Lite files are stored in:
+For the GitHub repository, the lightweight deployment formats are included:
 
 ```text
-models/tflite/
-├── model.tflite
-└── label.txt
-```
-
-### TensorFlow.js
-
-TensorFlow.js is used for browser-based or JavaScript-based deployment.
-
-The exported TensorFlow.js files are stored in:
-
-```text
-models/tfjs_model/
-├── model.json
-└── group1-shard1of1.bin
-```
+models/
+├── tflite/
+│   ├── model.tflite
+│   └── label.txt
+└── tfjs_model/
+    ├── model.json
+    └── group1-shard1of1.bin
 
 ---
 
